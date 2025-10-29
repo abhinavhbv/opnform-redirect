@@ -1,0 +1,19 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="referrer" content="unsafe-url">
+  <title>Redirecting to OpnForm</title>
+</head>
+<body>
+  Redirecting to contact form…
+  <script>
+    const formBase = "https://opnform.com/forms/contact-form-aisslz";
+    const fieldParamName = "78b1cae4-1067-4d53-91a1-583e6745bb66";
+    const ref = document.referrer || "";
+    const encodedRef = encodeURIComponent(ref);
+    const finalURL = formBase + "?" + fieldParamName + "=" + encodedRef;
+    window.location.replace(finalURL);
+  </script>
+</body>
+</html>
